@@ -32,3 +32,10 @@ plt.show()
 # Prepare Data
 X = df[['Study_Hours']]
 y = df['Exam_Marks']
+
+# Train Linear Regression Model
+model = LinearRegression()
+model.fit(X, y)
+print("Model Training Completed!")
+print("Slope:", model.coef_[0])
+print("Intercept:", model.intercept_)
