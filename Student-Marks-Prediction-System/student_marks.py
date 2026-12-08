@@ -14,3 +14,19 @@ print(df.info())
 
 print("\nStatistical Summary:")
 print(df.describe())
+
+# Exploratory Data Visualization
+plt.figure(figsize=(8, 5))
+
+plt.scatter(
+    df['Study_Hours'],
+    df['Exam_Marks']
+)
+
+plt.xlabel("Study Hours")
+plt.ylabel("Exam Marks")
+
+plt.title("Study Hours vs Exam Marks")
+
+plt.grid(True)
+plt.show()
