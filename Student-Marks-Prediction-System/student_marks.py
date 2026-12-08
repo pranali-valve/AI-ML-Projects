@@ -39,3 +39,30 @@ model.fit(X, y)
 print("Model Training Completed!")
 print("Slope:", model.coef_[0])
 print("Intercept:", model.intercept_)
+
+# Visualize Regression Line 
+predicted_marks = model.predict(X)
+
+plt.figure(figsize=(8, 5))
+
+plt.scatter(
+    X,
+    y,
+    color='blue',
+    label='Actual Marks'
+)
+
+plt.plot(
+    X,
+    predicted_marks,
+    color='red',
+    label='Regression Line'
+)
+
+plt.xlabel("Study Hours")
+plt.ylabel("Exam Marks")
+
+plt.title("Linear Regression - Student Marks Prediction")
+plt.legend()
+plt.grid(True)
+plt.show()
