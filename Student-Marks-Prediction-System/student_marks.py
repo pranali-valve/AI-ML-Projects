@@ -66,3 +66,13 @@ plt.title("Linear Regression - Student Marks Prediction")
 plt.legend()
 plt.grid(True)
 plt.show()
+
+# Predict Student Marks
+new_students = pd.DataFrame({
+    'Study_Hours': [3, 5, 7, 9, 11]
+})
+
+predictions = model.predict(new_students)
+new_students['Predicted_Marks'] = predictions
+print(new_students)
+
