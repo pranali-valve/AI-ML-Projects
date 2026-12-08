@@ -76,3 +76,29 @@ predictions = model.predict(new_students)
 new_students['Predicted_Marks'] = predictions
 print(new_students)
 
+# Actual vs Predicted Visualization 
+plt.figure(figsize=(8, 5))
+
+plt.scatter(
+    df['Study_Hours'],
+    df['Exam_Marks'],
+    color='blue',
+    label='Actual'
+)
+
+plt.scatter(
+    df['Study_Hours'],
+    predicted_marks,
+    color='red',
+    marker='x',
+    label='Predicted'
+)
+
+plt.xlabel("Study Hours")
+plt.ylabel("Exam Marks")
+
+plt.title("Actual vs Predicted Marks")
+
+plt.legend()
+plt.grid(True)
+plt.show()
