@@ -102,3 +102,23 @@ plt.title("Actual vs Predicted Marks")
 plt.legend()
 plt.grid(True)
 plt.show()
+
+# Evaluate Model Performance 
+from sklearn.metrics import (
+    mean_absolute_error,
+    mean_squared_error,
+    r2_score
+)
+
+mae = mean_absolute_error(y, predicted_marks)
+
+mse = mean_squared_error(y, predicted_marks)
+
+rmse = np.sqrt(mse)
+
+r2 = r2_score(y, predicted_marks)
+
+print("MAE:", mae)
+print("MSE:", mse)
+print("RMSE:", rmse)
+print("R2 Score:", r2)
