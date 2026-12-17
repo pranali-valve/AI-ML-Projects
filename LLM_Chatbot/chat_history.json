@@ -1,1 +1,25 @@
-[]
+{
+    "active_session_id": "dde3fd56",
+    "sessions": {
+        "63f5f2fc": {
+            "title": "New Chat",
+            "messages": []
+        },
+        "97e0b2df": {
+            "title": "New Chat",
+            "messages": []
+        },
+        "017372be": {
+            "title": "New Chat",
+            "messages": []
+        },
+        "9e229608": {
+            "title": "New Chat",
+            "messages": []
+        },
+        "dde3fd56": {
+            "title": "New Chat",
+            "messages": []
+        }
+    }
+}
