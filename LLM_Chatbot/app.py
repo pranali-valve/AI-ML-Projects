@@ -7,7 +7,6 @@ from google import genai
 from google.genai import types
 from dotenv import load_dotenv
 
-load_dotenv()
 
 # Configuration
 st.set_page_config(
@@ -16,18 +15,30 @@ st.set_page_config(
     layout="wide"
 )
 
+# Load environment variables
+load_dotenv()
+
+# Get API key and model from .env
 api_key = os.getenv("GEMINI_API_KEY")
 model = os.getenv("GEMINI_MODEL")
 
+# Get values from Streamlit Cloud Secrets
+try:
+    api_key = st.secrets.get("GEMINI_API_KEY", api_key)
+    model = st.secrets.get("GEMINI_MODEL", model)
+except Exception:
+    pass
+
+# Validate configuration
 if not api_key or not model:
-    st.error("Check GEMINI_API_KEY and GEMINI_MODEL in .env")
+    st.error("Please configure GEMINI_API_KEY and GEMINI_MODEL in Streamlit Secrets.")
     st.stop()
 
+# Initialize Gemini client
 client = genai.Client(api_key=api_key)
-HISTORY_FILE = "chat_history.json"
-
 
 # Load all chat sessions
+HISTORY_FILE = "chat_history.json"
 def load_data():
     try:
         with open(HISTORY_FILE, "r", encoding="utf-8") as file:
