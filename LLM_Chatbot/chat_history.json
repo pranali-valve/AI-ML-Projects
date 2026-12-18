@@ -1,5 +1,5 @@
 {
-    "active_session_id": "dde3fd56",
+    "active_session_id": "19bf7500",
     "sessions": {
         "63f5f2fc": {
             "title": "New Chat",
@@ -20,6 +20,19 @@
         "dde3fd56": {
             "title": "New Chat",
             "messages": []
+        },
+        "19bf7500": {
+            "title": "Hii",
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Hii"
+                },
+                {
+                    "role": "assistant",
+                    "content": "Hello! How can I help you today?"
+                }
+            ]
         }
     }
 }
