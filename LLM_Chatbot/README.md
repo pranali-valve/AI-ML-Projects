@@ -95,7 +95,7 @@ Deployment: https://ai-ml-projects-lgjg2bvtnv3r7fdnae9cv8.streamlit.app/
 
 ## 👩‍💻 Author
 
-**Pranali**
+**Pranali Valve**
 
 AI/ML Enthusiast & Developer
 
